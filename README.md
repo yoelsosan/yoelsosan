@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="#-"><img src="https://raw.githubusercontent.com/yoelsosan/yoelsosan/main/assets/header.svg" width="100%" alt="Yoel Solórzano Sánchez - Systems Engineer | Full Stack Developer"/></a>
+  <a href="#-"><img src="https://raw.githubusercontent.com/yoelsosan/yoelsosan/main/assets/header.svg?v=2" width="100%" alt="Yoel Solórzano Sánchez - Systems Engineer | Full Stack Developer"/></a>
 </div>
 
 <br/>
