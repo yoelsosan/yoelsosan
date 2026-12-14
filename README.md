@@ -1,20 +1,20 @@
 <div align="center">
-  <a href="#-"><img src="https://raw.githubusercontent.com/yoelsosan/yoelsosan/main/assets/header.svg" width="100%" alt="Yoel Solórzano - Full Stack Developer | Systems Engineering"/></a>
+  <a href="#-"><img src="https://raw.githubusercontent.com/yoelsosan/yoelsosan/main/assets/header.svg" width="100%" alt="Yoel Solórzano Sánchez - Systems Engineer | Full Stack Developer"/></a>
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="#-"><img src="https://img.shields.io/badge/TRUJILLO,_PERÚ-7c3aed?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación"/></a>
+  <a href="#-"><img src="https://img.shields.io/badge/TRUJILLO,_PERÚ-2563eb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación"/></a>
   &nbsp;
-  <a href="#-"><img src="https://img.shields.io/badge/ABIERTO_A_OPORTUNIDADES-a78bfa?style=for-the-badge" alt="Estado"/></a>
+  <a href="#-"><img src="https://img.shields.io/badge/ABIERTO_A_OPORTUNIDADES-3b82f6?style=for-the-badge" alt="Estado"/></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/yoel-sol%C3%B3rzano-s%C3%A1nchez-b85100434/" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-7c3aed?style=for-the-badge&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi40NiAxMC45aDIuNzl2OC4zN0g2LjQ2di04LjM3TTcuODYgNi41OGExLjYyIDEuNjIgMCAxIDAgMCAzLjI0IDEuNjIgMS42MiAwIDAgMCAwLTMuMjR6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-2563eb?style=for-the-badge&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi40NiAxMC45aDIuNzl2OC4zN0g2LjQ2di04LjM3TTcuODYgNi41OGExLjYyIDEuNjIgMCAxIDAgMCAzLjI0IDEuNjIgMS42MiAwIDAgMCAwLTMuMjR6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/>
   </a>
   &nbsp;
   <a href="mailto:yoelsosan@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-a78bfa?style=for-the-badge&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yNCA1LjQ1N3YxMy45MDljMCAuOTA0LS43MzIgMS42MzYtMS42MzYgMS42MzZoLTMuODE5VjExLjczTDEyIDE2LjY0bC02LjU0NS00LjkxdjkuMjczSDEuNjM2QTEuNjM2IDEuNjM2IDAgMCAxIDAgMTkuMzY2VjUuNDU3YzAtMi4wMjMgMi4zMDktMy4xNzggMy45MjctMS45NjRMNS40NTUgNC42NCAxMiA5LjU0OGw2LjU0NS00LjkxIDEuNTI4LTEuMTQ1QzIxLjY5IDIuMjggMjQgMy40MzQgMjQgNS40NTd6Ii8%2BPC9zdmc%2B" alt="Email"/>
+    <img src="https://img.shields.io/badge/EMAIL-3b82f6?style=for-the-badge&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yNCA1LjQ1N3YxMy45MDljMCAuOTA0LS43MzIgMS42MzYtMS42MzYgMS42MzZoLTMuODE5VjExLjczTDEyIDE2LjY0bC02LjU0NS00LjkxdjkuMjczSDEuNjM2QTEuNjM2IDEuNjM2IDAgMCAxIDAgMTkuMzY2VjUuNDU3YzAtMi4wMjMgMi4zMDktMy4xNzggMy45MjctMS45NjRMNS40NTUgNC42NCAxMiA5LjU0OGw2LjU0NS00LjkxIDEuNTI4LTEuMTQ1QzIxLjY5IDIuMjggMjQgMy40MzQgMjQgNS40NTd6Ii8%2BPC9zdmc%2B" alt="Email"/>
   </a>
 </div>
 
@@ -89,17 +89,17 @@
 ## GitHub en números · Stats
 
 <div align="center">
-<a href="#github-en-números--stats"><img height="170" src="https://github-stats-extended.vercel.app/api?username=yoelsosan&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C4B5FD&icon_color=8B5CF6&text_color=E9E5F5&ring_color=8B5CF6" alt="Estadísticas"/></a>
+<a href="#github-en-números--stats"><img height="170" src="https://github-stats-extended.vercel.app/api?username=yoelsosan&show_icons=true&hide_border=true&bg_color=0A0C10&title_color=93C5FD&icon_color=3B82F6&text_color=E5E7EB&ring_color=3B82F6" alt="Estadísticas"/></a>
 &nbsp;
-<a href="#github-en-números--stats"><img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yoelsosan&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C4B5FD&text_color=E9E5F5" alt="Lenguajes"/></a>
+<a href="#github-en-números--stats"><img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yoelsosan&layout=compact&hide_border=true&bg_color=0A0C10&title_color=93C5FD&text_color=E5E7EB" alt="Lenguajes"/></a>
 
 <br/><br/>
 
-<a href="#github-en-números--stats"><img src="https://streak-stats.demolab.com?user=yoelsosan&hide_border=true&background=0D0B14&ring=8B5CF6&fire=8B5CF6&currStreakNum=E9E5F5&sideNums=E9E5F5&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=8A84A3" alt="Racha"/></a>
+<a href="#github-en-números--stats"><img src="https://streak-stats.demolab.com?user=yoelsosan&hide_border=true&background=0A0C10&ring=3B82F6&fire=3B82F6&currStreakNum=E5E7EB&sideNums=E5E7EB&currStreakLabel=93C5FD&sideLabels=93C5FD&dates=9CA3AF" alt="Racha"/></a>
 
 <br/><br/>
 
-<a href="#github-en-números--stats"><img src="https://github-readme-activity-graph.vercel.app/graph?username=yoelsosan&bg_color=0D0B14&color=C4B5FD&line=8B5CF6&point=EFEBFA&area=true&area_color=8B5CF6&hide_border=true" alt="Actividad" width="100%"/></a>
+<a href="#github-en-números--stats"><img src="https://github-readme-activity-graph.vercel.app/graph?username=yoelsosan&bg_color=0A0C10&color=93C5FD&line=3B82F6&point=EFF6FF&area=true&area_color=3B82F6&hide_border=true" alt="Actividad" width="100%"/></a>
 
 </div>
 
@@ -109,8 +109,8 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/yoel-sol%C3%B3rzano-s%C3%A1nchez-b85100434/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-7c3aed?style=for-the-badge&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi40NiAxMC45aDIuNzl2OC4zN0g2LjQ2di04LjM3TTcuODYgNi41OGExLjYyIDEuNjIgMCAxIDAgMCAzLjI0IDEuNjIgMS42MiAwIDAgMCAwLTMuMjR6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/yoel-sol%C3%B3rzano-s%C3%A1nchez-b85100434/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-2563eb?style=for-the-badge&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi40NiAxMC45aDIuNzl2OC4zN0g2LjQ2di04LjM3TTcuODYgNi41OGExLjYyIDEuNjIgMCAxIDAgMCAzLjI0IDEuNjIgMS42MiAwIDAgMCAwLTMuMjR6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
 &nbsp;
-<a href="mailto:yoelsosan@gmail.com"><img src="https://img.shields.io/badge/EMAIL-a78bfa?style=for-the-badge&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yNCA1LjQ1N3YxMy45MDljMCAuOTA0LS43MzIgMS42MzYtMS42MzYgMS42MzZoLTMuODE5VjExLjczTDEyIDE2LjY0bC02LjU0NS00LjkxdjkuMjczSDEuNjM2QTEuNjM2IDEuNjM2IDAgMCAxIDAgMTkuMzY2VjUuNDU3YzAtMi4wMjMgMi4zMDktMy4xNzggMy45MjctMS45NjRMNS40NTUgNC42NCAxMiA5LjU0OGw2LjU0NS00LjkxIDEuNTI4LTEuMTQ1QzIxLjY5IDIuMjggMjQgMy40MzQgMjQgNS40NTd6Ii8%2BPC9zdmc%2B" alt="Email"/></a>
+<a href="mailto:yoelsosan@gmail.com"><img src="https://img.shields.io/badge/EMAIL-3b82f6?style=for-the-badge&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yNCA1LjQ1N3YxMy45MDljMCAuOTA0LS43MzIgMS42MzYtMS42MzYgMS42MzZoLTMuODE5VjExLjczTDEyIDE2LjY0bC02LjU0NS00LjkxdjkuMjczSDEuNjM2QTEuNjM2IDEuNjM2IDAgMCAxIDAgMTkuMzY2VjUuNDU3YzAtMi4wMjMgMi4zMDktMy4xNzggMy45MjctMS45NjRMNS40NTUgNC42NCAxMiA5LjU0OGw2LjU0NS00LjkxIDEuNTI4LTEuMTQ1QzIxLjY5IDIuMjggMjQgMy40MzQgMjQgNS40NTd6Ii8%2BPC9zdmc%2B" alt="Email"/></a>
 
 </div>
